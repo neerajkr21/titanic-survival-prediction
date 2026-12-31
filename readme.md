@@ -7,6 +7,11 @@ An end-to-end Machine Learning project that predicts passenger survival on the T
 ## 📌 Project Overview
 The objective of this project is to analyze passenger demographics and ticket details from the Titanic dataset, build a clean preprocessing and classification pipeline, evaluate model performance across key classification metrics, and deploy a user-friendly prediction form.
 
+### 🌐 Live Demo
+
+Try the interactive Titanic Survival Prediction form live on Streamlit Community Cloud:  
+👉 **[Launch Titanic Survival Predictor](https://titanic-survival-prediction-task.streamlit.app/)**
+
 ### Repository Structure
 ```text
 titanic-project/
